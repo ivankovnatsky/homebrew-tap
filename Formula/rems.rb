@@ -2,8 +2,8 @@ class Rems < Formula
   desc "Command-line tool for macOS Reminders"
   homepage "https://github.com/ivankovnatsky/rems"
   url "https://github.com/ivankovnatsky/rems.git",
-      tag:      "v0.1.0",
-      revision: "a5e673e6b6503c37025e2c9cb0c3ad8a6c985b46"
+      tag:      "v0.1.1",
+      revision: "7d2874a5be7a6b1a388d5a52b8ed2c3d73f20cf7"
   license "MIT"
 
   depends_on :macos
