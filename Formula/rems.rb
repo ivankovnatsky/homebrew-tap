@@ -3,7 +3,7 @@ class Rems < Formula
   homepage "https://github.com/ivankovnatsky/rems"
   url "https://github.com/ivankovnatsky/rems.git",
       tag:      "v0.1.0",
-      revision: "bffdea111570c2ab80e8bf23f7563bd2923f94ff"
+      revision: "a5e673e6b6503c37025e2c9cb0c3ad8a6c985b46"
   license "MIT"
 
   depends_on :macos
